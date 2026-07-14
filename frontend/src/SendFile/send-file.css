@@ -1,0 +1,191 @@
+@keyframes allAnimation {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+.send-file-container{
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding-bottom: 30px;
+    animation: allAnimation ease-in-out 0.6s forwards;
+}
+.send-file-container>h4{
+    margin: 30px 0;
+    padding: 0 200px;
+    text-align: center;
+}
+.send-file-container>h2{
+    margin-top: 30px;
+}
+.send-file-container>a{
+    text-decoration: none;
+    margin: 30px 0;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+    background-color: black;
+    color: white;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+.send-file-container>section{
+    background-color: rgba(226, 225, 225, 0.5);
+    border-radius: 30px;
+}
+.send-file-container>section>button{
+    margin-top: 20px;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    font-size: 15px;
+    background-color: green;
+    color: white;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+    font-weight: 700;
+}
+.send-file-container>section>button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+.send-file-container>section>h3{
+    margin: 20px 0;
+    color: rgb(215, 21, 21);
+}
+.send-file-container>section>button:hover{
+    color: green;
+    background-color: white;
+}
+.send-file-container>section>div{
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0;
+    width: 100%;
+}
+.send-file-container>section>div>h3{
+    margin-bottom: 8px;
+}
+.send-file-container>section>div>label{
+    margin: 5px 0;
+}
+.send-file-container>section>div:first-child>input{
+    margin: 10px 0;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+.send-file-container>section>div>textarea{
+    resize: none;
+    width: 100%;
+    min-height: 200px;
+    padding: 8px;
+}
+.amount-papers{
+    width: 30%;
+    padding: 10px;
+}
+.select-file>label{
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+    background-color: black;
+    color: white;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+.select-file>label:hover, .send-file-container>a:hover{
+    color: black;
+    background-color: white;
+}
+
+.good-submit{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    text-align: center;
+}
+.good-submit>h2{
+    color: rgb(97, 158, 7);
+}
+.good-submit>a{
+    text-decoration: none;
+    margin: 30px 0;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+    background-color: black;
+    color: white;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+.good-submit>a:hover{
+    color: black;
+    background-color: white;
+}
+
+@media (min-width: 320px) {
+    .send-file-container>section{
+        width: 95%;
+        padding: 20px 35px;
+    }
+    .send-file-container>section>div:first-child>input{
+        font-size: 13px;
+    }
+    .send-file-container>section>div>textarea{
+        font-size: 13px;
+    }
+    .send-file-container>section>div>label{
+        font-size: 15px;
+    }
+    .send-file-container>a{
+        width: 45%;
+    }
+}
+
+@media (min-width: 425px) {
+    .send-file-container>section{
+        width: 85%;
+        padding: 20px 35px;
+    }
+}
+
+@media (min-width: 768px) {
+    .send-file-container>section{
+        width: 50%;
+        padding: 20px 35px;
+    }
+    .send-file-container>a{
+        width: 30%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .send-file-container>section{
+        width: 40%;
+        padding: 20px 50px;
+    }
+    .send-file-container>section>div:first-child>input{
+        font-size: 16px;
+    }
+    .send-file-container>section>div>textarea{
+        font-size: 16px;
+    }
+    .send-file-container>section>div>label{
+        font-size: 16px;
+    }
+    .send-file-container>a{
+        width: 15%;
+    }
+}

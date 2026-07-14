@@ -1,0 +1,5 @@
+CREATE TABLE prices (
+    id SERIAL PRIMARY KEY,
+    name TEXT NOT NULL UNIQUE,
+    data JSONB NOT NULL
+);

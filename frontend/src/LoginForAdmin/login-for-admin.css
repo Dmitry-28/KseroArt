@@ -1,0 +1,50 @@
+.login-for-admin-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+}
+.login-for-admin-container>section>input{
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+}
+.login-for-admin-container>section>button{
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    border-radius: 0;
+    font-weight: 500;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+.login-for-admin-container>section>button:hover{
+    color: black;
+    background-color: white;
+}
+.login-for-admin-container>section>h3{
+    margin: 20px 0;
+    text-align: center;
+}
+
+@media (min-width: 320px) {
+    .login-for-admin-container>section{
+        width: 80%;
+    }
+}
+@media (min-width: 768px) {
+    .login-for-admin-container>section{
+        width: 45%;
+    }
+}
+@media (min-width: 1024px) {
+    .login-for-admin-container>section{
+        width: 25%;
+    }
+}

@@ -1,0 +1,319 @@
+
+.admin-panel-container>nav{
+    padding-top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.admin-panel-container>nav>span{
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.admin-panel-container>nav>span>a{
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 12px;
+    text-align: center;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+.admin-panel-container>nav>span>a:hover{
+    color: black;
+    background-color: white;
+}
+
+.admin-panel-container>section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+.admin-panel-container>section>div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+    width: 100%;
+}
+.admin-panel-container>section>div>h3{
+    margin-top: 10px;
+}
+.admin-panel-container>section>div>input{
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    padding: 10px;
+}
+.admin-panel-container>section>div>textarea{
+    resize: none;
+    min-height: 200px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    padding: 10px;
+}
+.admin-panel-container>section>button{
+    cursor: pointer;
+    text-align: center;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    border-radius: 0;
+    border: 0;
+    padding: 20px 0;
+    font-weight: 500;
+    font-size: 16px;
+    height: 100%;
+    margin: 30px 0;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+.admin-panel-container>section>button:hover{
+    color: black;
+    background-color: white;
+}
+#new_password>h3{
+    color: rgb(215, 21, 21);
+    margin: 10px 10px;
+    text-align: center;
+}
+
+
+.price-editor input{
+    padding: 6px;
+}
+.price-editor>h2{
+    margin: 20px 0;
+}
+.price-editor>div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+}
+.price-editor>div>div{
+    margin-bottom: 15px;
+}
+.price-editor>div>div>p{
+    margin: 12px 0;
+    font-weight: 600;
+    font-size: 1.17rem;
+}
+.price-editor>div>div>div>div{
+    margin: 10px 0;
+    padding-left: 20px;
+}
+.price-editor div[data-key="softcover"]{
+    padding-left: 40px;
+}
+.price-editor>div>div>div>div>p{
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.price-editor>div>div>div>div>div{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 250px));
+    gap: 20px; 
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+.price-editor>div>div>div>div>div>div>div{
+    margin: 10px 0;
+}
+.price-editor>div>div>div>div>div>div>div>div>div>div>div{
+    margin: 10px 0;
+}
+.price-editor>div>div>div>div>div>div>div>div>div{
+    margin-bottom: 30px;
+}
+
+.admin-panel-container>#orders>div{
+    width: 75%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+#orders>div>table{
+    min-width: 750px;
+    width: max-content;
+}
+#orders table,
+#orders th,
+#orders tr,
+#orders td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+#orders>div>table>tbody>tr>td>a{
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: 0;
+    font-size: 18px;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+#orders>div>table>tbody>tr>td>a:hover{
+    background-color: white;
+    color: black;
+}
+
+
+#orders-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+}
+#orders-container>a{
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: 0;
+    font-size: 18px;
+    margin: 30px 0;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+#orders-container>a:hover{
+    background-color: white;
+    color: black;
+}
+#orders-container>div{
+    background-color: rgba(226, 225, 225, 0.5);
+    border-radius: 30px;
+    overflow-wrap: anywhere;
+}
+#orders-container>div>p{
+    margin: 10px 0;
+}
+#orders-container>div>h3{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+#orders-container>div>h4{
+    margin-top: 30px;
+}
+#orders-container>div>button{
+    text-decoration: none;
+    text-align: center;
+    width: 80%;
+    padding: 10px;
+    background-color: rgb(23, 175, 94);
+    color: rgb(255, 255, 255);
+    border: 0;
+    font-size: 18px;
+    margin: 15px 0;
+    border: solid black 3px;
+    transition: 0.3s ease-in-out;
+}
+#orders-container>div>button:hover{
+    color: rgb(23, 175, 94);
+    background-color: rgb(255, 255, 255);
+}
+#orders-container>div>button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+
+.ready{
+    background-color: rgb(255, 166, 2);
+}
+.picked_up{
+    background-color: rgb(2, 226, 2);
+}
+
+@media (min-width: 320px) {
+    .admin-panel-container>nav>span{
+        width: 100%;
+    }
+    .admin-panel-container>nav>span>a{
+        width: 42%;
+    }
+    .admin-panel-container>section>div>input{
+        width: 70%;
+    }
+    .admin-panel-container>section>div>textarea{
+        width: 70%;
+    }
+    .admin-panel-container>section>button{
+        width: 55%;
+    }
+
+    .admin-panel-container>#orders>div{
+        width: 90%;
+        align-items: flex-start;
+    }
+
+    #orders-container>a{
+        width: 60%;
+    }
+    #orders-container>div{
+        max-width: 90%;
+        padding: 35px 15px;
+    }
+}
+@media (min-width: 768px) {
+    .admin-panel-container>nav>span{
+        width: 80%;
+    }
+    .admin-panel-container>nav>span>a{
+        width: 35%;
+    }
+    .admin-panel-container>section>div>input{
+        width: 45%;
+    }
+    .admin-panel-container>section>div>textarea{
+        width: 45%;
+    }
+    .admin-panel-container>section>button{
+        width: 35%;
+    }
+
+    #orders-container>a{
+        width: 40%;
+    }
+    #orders-container>div{
+        max-width: 80%;
+        padding: 35px 20px;
+    }
+}
+@media (min-width: 1024px) {
+    .admin-panel-container>nav>span{
+        width: 35%;
+    }
+    .admin-panel-container>section>div>input{
+        width: 25%;
+    }
+    .admin-panel-container>section>div>textarea{
+        width: 25%;
+    }
+    .admin-panel-container>section>button{
+        width: 20%;
+    }
+
+    .admin-panel-container>#orders>div{
+        width: 75%;
+        align-items: center;
+    }
+
+    #orders-container>a{
+        width: 20%;
+    }
+    #orders-container>div{
+        max-width: 50%;
+        padding: 35px;
+    }
+}

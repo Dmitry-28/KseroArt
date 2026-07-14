@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('./assets/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf') format('truetype-variations'),
+        url('./assets/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+}
+body{
+    font-family: 'Inter', sans-serif;
+}
+button, input, select, textarea{
+    font-family: 'Inter', sans-serif;
+} 
+
+@media (min-width: 1200px) {
+    #root{
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
