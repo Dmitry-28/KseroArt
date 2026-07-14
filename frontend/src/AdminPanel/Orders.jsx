@@ -64,7 +64,7 @@ const Orders = () => {
         async function newStatusOfOrderFun () {
            try {
                 const res = await fetch(
-                    `http://192.168.0.157:3000/newStatusOfOrder/${id}`,
+                    `/api/newStatusOfOrder/${id}`,
                     {
                         method: "PUT",
                         headers: {
@@ -121,7 +121,7 @@ const Orders = () => {
                     <h3>Plik:</h3>
 
                     <a 
-                        href={`http://192.168.0.157:3000/uploads/${order.file_path}`}
+                        href={`/api/uploads/${order.file_path}`}
                         download
                     >
                         {order.file_name}
