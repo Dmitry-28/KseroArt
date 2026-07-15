@@ -1,6 +1,5 @@
 const multer = require("multer");
 const path = require("path");
-const { fileTypeFromFile } = require("file-type");
 
 const storage = multer.diskStorage({
 
