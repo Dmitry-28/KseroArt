@@ -2,11 +2,9 @@ const express = require('express');
 const pool = require('../db');
 const router = express.Router();
 const upload = require('../middleware/multer');
-const { fileTypeFromFile } = require("file-type");
 const yauzl = require("yauzl");
 const path = require("path");
 const fs = require("fs/promises");
-
 
 
 router.post(
@@ -85,6 +83,8 @@ router.post(
         let type;
 
         try {
+            const { fileTypeFromFile } = await import('file-type');
+        
             type = await fileTypeFromFile(req.file.path);
         } catch (error) {
             return res.status(400).json({
